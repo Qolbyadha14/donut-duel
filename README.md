@@ -8,13 +8,13 @@ Entry for [Donut Duel: Recipes Go Head-to-Head](https://make.fun/bounty/u-rainaa
 
 ## The recipe
 
-**Apple-Cider Yeast Donuts, Cider Glaze (12)** — 981 characters.
+**Chocolate-Espresso Yeast Donuts, Coffee Glaze (12)** — 992 characters.
 
-A yeast donut built on standard enriched-dough ratios (500 g bread flour, 7 g instant yeast, 60 g sugar, 8 g salt, ~240 ml liquid + 2 eggs, 60 g butter), with apple cider reduced from 360 ml to 225 ml so the flavour concentrates: 180 ml in the dough, 3 tbsp in the glaze. Seven ordered steps with times and temperatures, from the 12-minute cider reduction to frying at 175 °C for 60–75 seconds per side, plus beginner cues (dough "soft and slightly tacky", a dough scrap that "should sizzle and rise at once") and a cider glaze with exact amounts.
+A yeast donut built on the proven enriched-dough ratios from v1 (500 g bread flour, 7 g instant yeast, 60 g butter), adjusted for cocoa: milk raised to 260 ml because cocoa absorbs liquid, 40 g Dutch-process cocoa and 2 tsp instant espresso powder in the dough, 70 g sugar to balance the cocoa's bitterness. Seven ordered steps with times and temperatures, from kneading 9 minutes to frying at 175 °C for 60–75 seconds per side, plus beginner cues (dough "soft and slightly tacky", donuts "springy when pressed" — colour can't be judged on dark dough) and a coffee glaze (150 g icing sugar, 45 ml strong hot espresso) with chopped dark chocolate on top.
 
 ## Why this angle
 
-The field is saturated with brown-butter maple clones (about 8 of the 24 newest public entries share near-identical ratios), plus cardamom, vanilla and pumpkin-spice repeats. Apple cider is a canonical donut flavour that no sampled entry uses — real, delicious and distinctive, not a gimmick.
+The field is saturated with brown-butter maple clones (about 8 of the 24 newest public entries share near-identical ratios), plus cardamom, vanilla and pumpkin-spice repeats — and no chocolate at all. Chocolate-espresso is a canonical, indulgent pairing: cocoa dough, espresso in the dough to deepen the chocolate, and a real coffee glaze. v1's apple-cider angle (also canonical and absent) scored only 50.2% in Round 1 (#1361/2675), so v2 switches flavour rather than polishing the same recipe.
 
 ## Run
 
